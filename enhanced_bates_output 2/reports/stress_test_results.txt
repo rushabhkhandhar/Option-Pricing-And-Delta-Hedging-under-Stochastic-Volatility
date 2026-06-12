@@ -1,0 +1,219 @@
+======================================================================
+STRESS TEST RESULTS - Enhanced Bates Volatility Arbitrage Strategy
+======================================================================
+
+Scenarios Tested:
+  1. Market Crash: Spot -20%, Volatility +50%
+  2. Market Rally: Spot +10%, Volatility -20%
+  3. Volatility Spike: Volatility +100%
+
+----------------------------------------------------------------------
+
+Date: 2024-02-01 00:00:00 | Portfolio Size: 6 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹    -250,448.87 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -154,159.52 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     281,684.00 (GAIN)
+
+
+Date: 2024-02-02 00:00:00 | Portfolio Size: 12 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,012,861.53 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -115,459.00 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹    -413,119.95 (LOSS)
+
+
+Date: 2024-02-05 00:00:00 | Portfolio Size: 16 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹     224,956.24 (GAIN)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -408,379.18 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹   1,529,208.72 (GAIN)
+
+
+Date: 2024-02-06 00:00:00 | Portfolio Size: 21 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,235,952.11 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹     128,980.93 (GAIN)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹  -1,101,848.86 (LOSS)
+
+
+Date: 2024-02-07 00:00:00 | Portfolio Size: 25 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,622,077.69 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹      -1,031.65 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹  -1,037,252.27 (LOSS)
+
+
+Date: 2024-02-08 00:00:00 | Portfolio Size: 22 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹    -965,222.05 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -161,335.30 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     -13,764.85 (LOSS)
+
+
+Date: 2024-02-09 00:00:00 | Portfolio Size: 26 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,405,111.70 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -141,073.88 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹    -136,457.14 (LOSS)
+
+
+Date: 2024-02-12 00:00:00 | Portfolio Size: 22 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹     110,991.41 (GAIN)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -491,290.71 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹   1,667,345.57 (GAIN)
+
+
+Date: 2024-02-13 00:00:00 | Portfolio Size: 27 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,919,531.49 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹     -83,306.50 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹    -931,984.12 (LOSS)
+
+
+Date: 2024-02-14 00:00:00 | Portfolio Size: 25 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -2,274,773.83 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹      67,399.45 (GAIN)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹  -1,705,272.52 (LOSS)
+
+
+Date: 2024-02-15 00:00:00 | Portfolio Size: 31 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,685,173.78 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -434,837.73 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     269,442.20 (GAIN)
+
+
+Date: 2024-02-16 00:00:00 | Portfolio Size: 29 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -2,812,746.23 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹     -34,641.51 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹  -1,660,427.64 (LOSS)
+
+
+Date: 2024-02-19 00:00:00 | Portfolio Size: 35 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,797,951.43 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -561,547.77 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     479,527.27 (GAIN)
+
+
+Date: 2024-02-20 00:00:00 | Portfolio Size: 40 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -3,480,145.21 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -252,262.70 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹  -1,396,188.63 (LOSS)
+
+
+Date: 2024-02-21 00:00:00 | Portfolio Size: 38 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -1,910,768.50 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -650,113.87 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     884,466.19 (GAIN)
+
+
+Date: 2024-02-22 00:00:00 | Portfolio Size: 44 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -3,282,531.99 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -657,819.14 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     428,512.39 (GAIN)
+
+
+Date: 2024-02-23 00:00:00 | Portfolio Size: 45 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -3,201,912.78 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -697,136.62 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     428,512.39 (GAIN)
+
+
+Date: 2024-02-26 00:00:00 | Portfolio Size: 48 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -3,698,427.32 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -468,265.00 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹    -778,963.95 (LOSS)
+
+
+Date: 2024-02-28 00:00:00 | Portfolio Size: 43 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -2,650,792.33 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -447,714.85 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     -98,401.34 (LOSS)
+
+
+Date: 2024-02-29 00:00:00 | Portfolio Size: 44 positions
+----------------------------------------
+  Scenario_Market_Crash_(-20%_Spot_+50%_Vol):
+    PnL Impact: ₹  -2,663,330.40 (LOSS)
+  Scenario_Market_Rally_(+10%_Spot_-20%_Vol):
+    PnL Impact: ₹    -446,548.38 (LOSS)
+  Scenario_Vol_Spike_(+100%_Vol):
+    PnL Impact: ₹     -98,401.34 (LOSS)
+
+======================================================================
+SUMMARY - Worst Case Scenarios
+======================================================================
+  Max Loss (Crash):     ₹  -3,698,427.32
+  Avg Impact (Crash):   ₹  -1,876,690.58
+  Max Loss (Rally):     ₹    -697,136.62
+  Avg Impact (Rally):   ₹    -300,527.15
+  Max Loss (Vol Spike): ₹  -1,705,272.52
+  Avg Impact (Spike):   ₹    -170,169.19

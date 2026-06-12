@@ -1,0 +1,2 @@
+start_date,end_date,total_days,initial_capital,final_value,total_pnl,total_return_pct,win_rate,winning_days,losing_days,profit_factor,gross_profit,gross_loss,max_drawdown,max_drawdown_pct,sharpe_ratio,mean_daily_pnl,median_daily_pnl,total_transaction_costs
+2024-02-01,2024-02-29,20,100000.0,96760.70684797256,-3239.2931520274433,-3.2392931520274435,0.3,6,14,0.7107410458659095,7959.2993400335545,11198.592492060998,-4960.849402377295,-4.960849402377295,-1.7502917071573927,-161.96465760137215,-165.72000967286294,1868.9750397222967
